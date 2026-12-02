@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Evento Social</title>
+<style>
+body{font-family:Arial;margin:0;background:#eef5f5;text-align:center;color:#263746}
+header{background:linear-gradient(120deg,#123b63,#168b85);color:white;padding:45px}
+nav{background:#102f50;padding:15px}
+nav a{color:white;text-decoration:none;margin:12px}
+nav a:hover{color:#57d6b1}
+section{padding:35px 15px}
+h2{color:#123b63}
+.portada{background:white;padding:35px;margin:25px auto;max-width:700px;border-radius:12px;box-shadow:0 3px 10px #aaa}
+.tarjeta{background:white;display:inline-block;padding:22px;margin:12px;width:210px;border-radius:12px;box-shadow:0 3px 10px #aaa}
+.tarjeta h3{color:#168b85}
+button{background:#168b85;color:white;padding:12px 22px;border:0;border-radius:8px;cursor:pointer}
+.gris{background:#dcebea}
+footer{background:#102f50;color:white;padding:20px}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>¡Participa y sé parte del cambio!</h1>
+<p>Un espacio para aprender, compartir y convivir.</p>
+</header>
+
+<!-- PORTADA -->
+<section>
+<div class="portada">
+<h2>PROYECTO DE EVENTO SOCIAL</h2>
+<h3>Equipo 3</h3>
+<p>Jorge Alberto González Chávez</p>
+<p>Glenda Muciño Romero</p>
+<p>Luis Armando Quinta García</p>
+<p>Jonathan Jaziel Salazar Fabila</p>
+<hr>
+<p><b>Escuela:</b> CETIS No. 64</p>
+<p><b>Grupo:</b> 3PAV</p>
+<p><b>Materia:</b> Emplea Frameworks para el Desarrollo del Software</p>
+<p><b>Docente:</b> Concepción de la Luz Mendoza Mendoza</p>
+<p><b>Ciclo escolar:</b> 2026-2027</p>
+</div>
+</section>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#proyecto">Proyecto</a>
+<a href="#actividades">Actividades</a>
+<a href="#conclusion">Conclusión</a>
+</nav>
+
+<section id="inicio">
+<h2>Bienvenidos</h2>
+<p>Te invitamos a conocer nuestro evento social,
+donde encontrarás actividades educativas y recreativas.</p>
+<button onclick="saludar()">Conocer más</button>
+<p id="mensaje"></p>
+</section>
+
+<section class="gris" id="proyecto">
+<h2>¿De qué trata nuestro proyecto?</h2>
+<p>Consiste en organizar un evento social que incluya
+talleres, charlas y una feria para fomentar la participación,
+el aprendizaje y la convivencia entre las personas.</p>
+</section>
+
+<section id="actividades">
+<h2>Actividades principales</h2>
+<div class="tarjeta">
+<h3>🧩 Talleres</h3>
+<p>Actividades prácticas para aprender habilidades y desarrollar la creatividad.</p>
+</div>
+<div class="tarjeta">
+<h3>Charlas y pláticas</h3>
+<p>Espacios para compartir información, experiencias y conocimientos.</p>
+</div>
+<div class="tarjeta">
+<h3>Feria</h3>
+<p>Exposición de proyectos, productos e ideas de los participantes.</p>
+</div>
+</section>
+
+<section class="gris">
+<h2>Objetivo</h2>
+<p>Promover la participación social, el trabajo en equipo
+y el intercambio de conocimientos mediante actividades
+que beneficien a la comunidad.</p>
+</section>
+
+<section id="conclusion">
+<h2>Conclusión</h2>
+<p>Este proyecto nos permite comprender la importancia
+de convivir, aprender y colaborar con otras personas.
+Los eventos sociales ayudan a fortalecer nuestra comunidad.</p>
+</section>
+
+<footer>
+<p>Proyecto de Evento Social | Equipo 3</p>
+<p>CETIS No. 64 | 2026-2027</p>
+</footer>
+
+<script>
+function saludar(){
+document.getElementById("mensaje").innerHTML=
+"¡Gracias por visitar nuestra página!";
+}
+</script>
+
+</body>
+</html>
